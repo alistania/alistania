@@ -1,8 +1,7 @@
 <div align="center">
 
-<img src="https://github.com/user-attachments/assets/3ad7aac2-771c-4702-8277-3b38db126523" width="250" height="auto" align="left"></img></a>
-
-<p align="center" > <code style=>stay close to me.</code> 
+<img width="315" align="left" height="669" alt="image" src="https://github.com/user-attachments/assets/d0e2a127-efde-4572-be23-d84e4c39f1bf" />
+<p align="center"> <code style=>stay close to me.</code> 
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
