@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/user-attachments/assets/3ad7aac2-771c-4702-8277-3b38db126523" width="350" height="auto" align="left"></img></a>
+<img src="https://github.com/user-attachments/assets/3ad7aac2-771c-4702-8277-3b38db126523" width="250" height="auto" align="left"></img></a>
 
 <p align="center" > <code style=>stay close to me.</code> 
 
