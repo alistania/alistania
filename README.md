@@ -11,8 +11,8 @@
 
 .
 
-.
-<p align="center"> <code style=>stay close to me.</code> 
+<p align="center"> <code style=>I would've stayed far away from you,</code> 
+<p align="center"> <code style=>the sky's kindest, most radiant star. </code> 
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
