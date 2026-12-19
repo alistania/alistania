@@ -4,13 +4,7 @@
 𓐇   (- -)人    𓈈ྀིྀ     𓈒𓏸✿🦎。
 
  <br>
-<img src="https://files.catbox.moe/6ejdgg.gif" width="~" height="40" align="center" hspace="0" alt="LYRICS I"/><br>
- <br>
-<img src="https://files.catbox.moe/6ejdgg.gif" width="~" height="40" align="center" hspace="0" alt="LYRICS I"/><br>
- <br>
-<img src="https://files.catbox.moe/6ejdgg.gif" width="~" height="40" align="center" hspace="0" alt="LYRICS I"/><br>
- <br>
- <img src="https://files.catbox.moe/6ejdgg.gif" width="~" height="40" align="center" hspace="0" alt="LYRICS I"/><br>
+<img src="https://files.catbox.moe/l9y9n4.png" width="~" height="350" align="center" hspace="0" alt="LYRICS I"/><br>
  <br>
 
 <p align="center"> <code style=>I would've stayed far away from you,</code> 
