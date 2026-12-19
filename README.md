@@ -2,10 +2,17 @@
 
 <img width="315" align="left" height="669" alt="image" src="https://github.com/user-attachments/assets/d0e2a127-efde-4572-be23-d84e4c39f1bf" />
 𓐇   (- -)人    𓈈ྀིྀ     𓈒𓏸✿🦎。
-
- <br>
-<img src="https://files.catbox.moe/l9y9n4.png" width="~" height="350" align="center" hspace="0" alt="LYRICS I"/><br>
- <br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 <p align="center"> <code style=>I would've stayed far away from you,</code> 
 <p align="center"> <code style=>the sky's kindest, most radiant star. </code> 
